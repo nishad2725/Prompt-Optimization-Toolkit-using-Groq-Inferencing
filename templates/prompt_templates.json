@@ -1,0 +1,14 @@
+{
+  "summarization": [
+    "Summarize the following text in 2-3 sentences.",
+    "Provide a concise summary and list 3 key points."
+  ],
+  "qa": [
+    "Answer the question based on the text below. If not present, say 'insufficient information'.",
+    "Provide a short answer and one supporting sentence from the text."
+  ],
+  "code": [
+    "Write a unit test for the following Python function.",
+    "Refactor the following function to be more readable and efficient."
+  ]
+}

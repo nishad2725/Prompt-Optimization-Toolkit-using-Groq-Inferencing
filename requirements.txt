@@ -1,0 +1,13 @@
+streamlit
+requests
+fastapi
+uvicorn
+pydantic
+python-multipart
+pytest
+gunicorn
+httpx[http2]
+sqlmodel
+uvicorn[standard]
+aiofiles
+

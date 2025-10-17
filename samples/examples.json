@@ -1,0 +1,24 @@
+{
+  "summarization": [
+    {
+      "id": "sum_1",
+      "input": "The quick brown fox jumps over the lazy dog. This sentence is commonly used to test fonts and typing.",
+      "gold": "A sentence used to test fonts and typing that contains all letters of the English alphabet."
+    }
+  ],
+  "qa": [
+    {
+      "id": "qa_1",
+      "input": "Ada Lovelace was an English mathematician and writer, chiefly known for her work on Charles Babbage's early mechanical general-purpose computer, the Analytical Engine.",
+      "question": "Who worked on the Analytical Engine?",
+      "gold": "Ada Lovelace and Charles Babbage"
+    }
+  ],
+  "code": [
+    {
+      "id": "code_1",
+      "input": "def add(a, b):\n    return a + b\n",
+      "gold_test": "assert add(2,3) == 5"
+    }
+  ]
+}
